@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 Your Name
+ * Copyright (c) 2026 Jonathan Baxter
  * SPDX-License-Identifier: Apache-2.0
  */
 
@@ -17,7 +17,15 @@ module tt_um_example (
 );
 
   // All output pins must be assigned. If not used, assign to 0.
-  assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
+    assign uo_out[0]  = ui_in[0] & ui_in[1];
+    assign uo_out[1]  = 0;
+    assign uo_out[2]  = 0;
+    assign uo_out[3]  = 0;
+    assign uo_out[4]  = 0;
+    assign uo_out[5]  = 0;
+    assign uo_out[6]  = 0;
+    assign uo_out[7]  = 0;
+
   assign uio_out = 0;
   assign uio_oe  = 0;
 
